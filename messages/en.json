@@ -7,11 +7,111 @@
     "title": "Text Cleaner",
     "subtitle": "Clean your text beautifully"
   },
+  "tabs": {
+    "basic": "Basic Clean",
+    "case": "Case Convert",
+    "advanced": "Advanced",
+    "extract": "Extract",
+    "encode": "Encode",
+    "find": "Find & Replace",
+    "presets": "Presets"
+  },
+  "stats": {
+    "title": "Text Statistics",
+    "characters": "Characters",
+    "charactersNoSpaces": "No Spaces",
+    "words": "Words",
+    "sentences": "Sentences",
+    "lines": "Lines",
+    "paragraphs": "Paragraphs",
+    "readingTime": "Reading Time",
+    "minutes": "min"
+  },
   "options": {
     "title": "Cleaning Options",
     "removeExtraSpaces": "Remove Extra Spaces",
     "removeHtmlTags": "Remove HTML Tags",
     "removeLineBreaks": "Clean Line Breaks"
+  },
+  "case": {
+    "title": "Case Conversion",
+    "upper": "UPPERCASE",
+    "lower": "lowercase",
+    "title": "Title Case",
+    "sentence": "Sentence case",
+    "toggle": "tOGGLE cASE",
+    "camel": "camelCase",
+    "snake": "snake_case",
+    "kebab": "kebab-case"
+  },
+  "advanced": {
+    "title": "Advanced Tools",
+    "removeDuplicateLines": "Remove Duplicate Lines",
+    "removeDuplicateWords": "Remove Duplicate Words",
+    "removeEmptyLines": "Remove Empty Lines",
+    "removeSpecialChars": "Remove Special Characters",
+    "removeEmojis": "Remove Emojis",
+    "removePunctuation": "Remove Punctuation",
+    "reverseText": "Reverse Text",
+    "reverseLines": "Reverse Lines",
+    "sortAZ": "Sort A-Z",
+    "sortZA": "Sort Z-A",
+    "shuffle": "Shuffle Lines",
+    "removeMarkdown": "Remove Markdown",
+    "formatJson": "Format JSON",
+    "addIndent": "Add Indentation",
+    "removeIndent": "Remove Indentation"
+  },
+  "extract": {
+    "title": "Extract Tools",
+    "emails": "Extract Emails",
+    "urls": "Extract URLs",
+    "phones": "Extract Phone Numbers",
+    "numbers": "Extract Numbers",
+    "hashtags": "Extract Hashtags",
+    "mentions": "Extract Mentions"
+  },
+  "encode": {
+    "title": "Encode/Decode",
+    "base64Encode": "Base64 Encode",
+    "base64Decode": "Base64 Decode",
+    "urlEncode": "URL Encode",
+    "urlDecode": "URL Decode",
+    "htmlEncode": "HTML Entities Encode",
+    "htmlDecode": "HTML Entities Decode",
+    "unicodeEncode": "Unicode Encode",
+    "unicodeDecode": "Unicode Decode",
+    "binaryEncode": "Binary Encode",
+    "binaryDecode": "Binary Decode",
+    "hexEncode": "Hex Encode",
+    "hexDecode": "Hex Decode"
+  },
+  "findReplace": {
+    "title": "Find & Replace",
+    "findLabel": "Find",
+    "findPlaceholder": "Enter text to find...",
+    "replaceLabel": "Replace",
+    "replacePlaceholder": "Enter replacement text...",
+    "caseSensitive": "Case Sensitive",
+    "useRegex": "Use Regex",
+    "matches": "{count} found",
+    "findButton": "Find",
+    "replaceButton": "Replace All"
+  },
+  "presets": {
+    "title": "Preset Manager",
+    "saveNew": "Save New Preset",
+    "export": "Export",
+    "import": "Import",
+    "load": "Load",
+    "save": "Save",
+    "delete": "Delete",
+    "nameLabel": "Preset Name",
+    "namePlaceholder": "e.g. Blog Cleaner",
+    "descriptionLabel": "Description (Optional)",
+    "descriptionPlaceholder": "Describe what this preset does...",
+    "noPresets": "No saved presets",
+    "confirmDelete": "Are you sure you want to delete this preset?"
   },
   "input": {
     "placeholder": "Paste your text here...",
@@ -19,13 +119,14 @@
   },
   "output": {
     "placeholder": "Cleaned text will appear here...",
-    "label": "Cleaned Text"
+    "label": "Result Text"
   },
   "buttons": {
     "clean": "Clean",
     "copy": "Copy",
     "reset": "Reset",
-    "copied": "Copied!"
+    "copied": "Copied!",
+    "apply": "Apply"
   },
   "footer": {
     "madeWith": "Made with",
@@ -37,4 +138,3 @@
     "toggle": "Toggle Theme"
   }
 }
-

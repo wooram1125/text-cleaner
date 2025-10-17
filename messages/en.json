@@ -1,0 +1,40 @@
+{
+  "app": {
+    "title": "Text Cleaner",
+    "description": "A simple tool to remove unnecessary line breaks, spaces, and HTML tags from copied text"
+  },
+  "header": {
+    "title": "Text Cleaner",
+    "subtitle": "Clean your text beautifully"
+  },
+  "options": {
+    "title": "Cleaning Options",
+    "removeExtraSpaces": "Remove Extra Spaces",
+    "removeHtmlTags": "Remove HTML Tags",
+    "removeLineBreaks": "Clean Line Breaks"
+  },
+  "input": {
+    "placeholder": "Paste your text here...",
+    "label": "Original Text"
+  },
+  "output": {
+    "placeholder": "Cleaned text will appear here...",
+    "label": "Cleaned Text"
+  },
+  "buttons": {
+    "clean": "Clean",
+    "copy": "Copy",
+    "reset": "Reset",
+    "copied": "Copied!"
+  },
+  "footer": {
+    "madeWith": "Made with",
+    "by": "by"
+  },
+  "theme": {
+    "light": "Light Mode",
+    "dark": "Dark Mode",
+    "toggle": "Toggle Theme"
+  }
+}
+

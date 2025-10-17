@@ -1,0 +1,40 @@
+{
+  "app": {
+    "title": "텍스트 정리기",
+    "description": "복붙한 텍스트의 불필요한 줄바꿈, 공백, HTML 태그를 제거해 깔끔하게 만드는 툴"
+  },
+  "header": {
+    "title": "텍스트 정리기",
+    "subtitle": "깔끔하게 텍스트를 정리하세요"
+  },
+  "options": {
+    "title": "정리 옵션",
+    "removeExtraSpaces": "불필요한 공백 제거",
+    "removeHtmlTags": "HTML 태그 제거",
+    "removeLineBreaks": "줄바꿈 정리"
+  },
+  "input": {
+    "placeholder": "여기에 텍스트를 붙여넣으세요...",
+    "label": "원본 텍스트"
+  },
+  "output": {
+    "placeholder": "정리된 텍스트가 여기에 표시됩니다...",
+    "label": "정리된 텍스트"
+  },
+  "buttons": {
+    "clean": "정리하기",
+    "copy": "복사하기",
+    "reset": "초기화",
+    "copied": "복사됨!"
+  },
+  "footer": {
+    "madeWith": "로 만들어짐",
+    "by": "by"
+  },
+  "theme": {
+    "light": "라이트 모드",
+    "dark": "다크 모드",
+    "toggle": "테마 전환"
+  }
+}
+

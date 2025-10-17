@@ -1,36 +1,168 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ✨ Text Cleaner
 
-## Getting Started
+깔끔하게 텍스트를 정리하는 웹 애플리케이션입니다. 복붙한 텍스트의 불필요한 줄바꿈, 공백, HTML 태그를 손쉽게 제거할 수 있습니다.
 
-First, run the development server:
+A simple web application to clean and format your text. Easily remove unnecessary line breaks, spaces, and HTML tags from copied text.
+
+## 🚀 기능 (Features)
+
+- ✅ **불필요한 공백 제거** - Remove extra spaces
+- ✅ **HTML 태그 제거** - Remove HTML tags
+- ✅ **줄바꿈 정리** - Clean line breaks
+- ✅ **원클릭 복사** - One-click copy
+- 🌐 **다국어 지원** - Multi-language support (한국어, English)
+- 🌓 **다크모드** - Dark mode support
+- 📱 **반응형 디자인** - Responsive design
+- 💰 **Google AdSense 통합** - Google AdSense integration ready
+
+## 🛠️ 기술 스택 (Tech Stack)
+
+- **Framework**: Next.js 15
+- **Language**: TypeScript
+- **Styling**: TailwindCSS
+- **다국어**: next-intl
+- **다크모드**: next-themes
+- **Icons**: lucide-react
+- **배포**: Vercel
+
+## 📦 설치 (Installation)
 
 ```bash
+# 저장소 클론
+git clone <your-repo-url>
+cd text-cleaner
+
+# 의존성 설치
+npm install
+
+# 개발 서버 실행
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+브라우저에서 [http://localhost:3000](http://localhost:3000)을 열어 확인하세요.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🔧 환경 변수 설정
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+프로젝트 루트에 `.env.local` 파일을 생성하고 다음 내용을 추가하세요:
 
-## Learn More
+```env
+# Google AdSense
+NEXT_PUBLIC_ADSENSE_ID=ca-pub-YOUR-ADSENSE-ID
 
-To learn more about Next.js, take a look at the following resources:
+# Google Analytics (선택)
+NEXT_PUBLIC_GA_ID=G-YOUR-GA-ID
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# 사이트 URL (배포 후)
+NEXT_PUBLIC_SITE_URL=https://your-domain.com
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📁 프로젝트 구조
 
-## Deploy on Vercel
+```
+text-cleaner/
+├── app/
+│   ├── [locale]/          # 다국어 라우팅
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── layout.tsx
+│   ├── globals.css
+│   ├── sitemap.ts         # SEO: 사이트맵
+│   └── manifest.ts        # PWA 매니페스트
+├── components/            # React 컴포넌트
+│   ├── TextCleaner.tsx   # 메인 텍스트 정리 컴포넌트
+│   ├── Header.tsx
+│   ├── Footer.tsx
+│   ├── ThemeToggle.tsx
+│   ├── LanguageToggle.tsx
+│   ├── ThemeProvider.tsx
+│   └── AdSense.tsx
+├── lib/                   # 유틸리티 함수
+│   ├── textCleaner.ts    # 텍스트 정리 로직
+│   └── utils.ts
+├── messages/              # 다국어 번역 파일
+│   ├── ko.json
+│   └── en.json
+├── public/
+│   └── robots.txt         # SEO: 검색 엔진 크롤링
+├── i18n.ts               # 다국어 설정
+├── middleware.ts         # Next.js 미들웨어
+└── next.config.ts
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🚀 배포 (Deployment)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Vercel 배포
+
+1. [Vercel](https://vercel.com)에 가입
+2. GitHub 저장소 연결
+3. 환경 변수 설정
+4. 배포!
+
+```bash
+# 또는 Vercel CLI 사용
+npm i -g vercel
+vercel
+```
+
+### 환경 변수 설정 (Vercel)
+
+Vercel 대시보드에서 다음 환경 변수를 설정하세요:
+- `NEXT_PUBLIC_ADSENSE_ID`
+- `NEXT_PUBLIC_GA_ID`
+- `NEXT_PUBLIC_SITE_URL`
+
+## 💰 수익화 (Monetization)
+
+### Google AdSense 설정
+
+1. [Google AdSense](https://www.google.com/adsense/)에 가입
+2. 사이트 승인 받기
+3. AdSense Publisher ID 발급받기
+4. `.env.local` 또는 Vercel 환경 변수에 ID 추가
+5. 광고 게재 시작!
+
+### 광고 위치 커스터마이징
+
+`app/[locale]/page.tsx`에서 `<AdSense />` 컴포넌트의 위치를 조정할 수 있습니다.
+
+## 📈 마케팅 전략
+
+1. **무료 툴 등록**
+   - Product Hunt
+   - Reddit
+   - Hacker News
+   - 각종 개발자 커뮤니티
+
+2. **SEO 최적화**
+   - 블로그 포스팅
+   - 키워드 최적화
+   - 백링크 구축
+
+3. **소셜 미디어**
+   - Twitter/X 공유
+   - LinkedIn 게시
+   - Facebook 그룹
+
+## 🔍 향후 개발 계획
+
+- [ ] AI 문장 정리 기능 (ChatGPT/Claude API)
+- [ ] 더 많은 언어 지원
+- [ ] 텍스트 변환 옵션 추가 (대소문자, 숫자 등)
+- [ ] 사용자 프리셋 저장 기능
+- [ ] 브라우저 익스텐션
+
+## 📝 라이선스
+
+MIT License
+
+## 🤝 기여하기
+
+Pull Request는 언제나 환영합니다!
+
+## 📧 문의
+
+문의사항이 있으시면 이슈를 등록해 주세요.
+
+---
+
+Made with ❤️ by Text Cleaner Team
